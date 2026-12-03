@@ -11,18 +11,16 @@ dotnet build Agent/Agent.csproj
 dotnet run --no-build --project Agent -- replay
 ```
 
-Die Musterlösung sollte zwei Katalogbelege und eine Preisdifferenz von **25,40 EUR** ausgeben. Die Differenz richtet sich nach den Ländereinstellungen Ihres Rechners: Bei englischen Einstellungen erscheint `Differenz: 25.40 EUR`. Das ist derselbe Betrag und kein Fehler. Im Replay erzeugt ein festes Skript die Modellnachrichten. Der Client fragt die Werkzeugliste beim lokalen Katalogserver ab und ruft dort zweimal das Werkzeug auf. Den Schlüssel vom Trainer brauchen Sie erst in Teil B.
+Im Paket ist die Methode `ForResult` in [ToolMessages.cs](Agent/ToolMessages.cs) noch leer. Das Replay endet deshalb mit „The method or operation is not implemented.“ Im Replay erzeugt ein festes Skript die Modellnachrichten. Der Client fragt die Werkzeugliste beim lokalen Katalogserver ab und ruft dort das Werkzeug auf. Den Schlüssel vom Trainer brauchen Sie erst in Teil B.
 
-1. Öffnen Sie in Ihrer Arbeitskopie [ToolMessages.cs](Agent/ToolMessages.cs). Ersetzen Sie die Methode `ForResult` samt Rumpf durch eine leere Fassung.
+```csharp
+    // Bilden Sie die Chat-Completions-Nachricht für das Ergebnis eines Tool-Aufrufs.
+    public static JsonObject ForResult(string callId, string content) =>
+        throw new NotImplementedException();
+```
 
-   ```csharp
-       public static JsonObject ForResult(string callId, string content) =>
-           throw new NotImplementedException();
-   ```
-
-   Starten Sie das Replay mit `dotnet run --project Agent -- replay`. Der Befehl baut den geänderten Code. Der Lauf endet mit „The method or operation is not implemented.“
-2. Verfolgen Sie in [Program.cs](Agent/Program.cs) die Schritte ab `ListToolsAsync`. Welche Komponente liefert das Schema für `get_product`? Wo wird daraus `tools[].function.parameters` für die Modellanfrage?
-3. Implementieren Sie `ForResult(callId, content)`. Die Toolantwort enthält `role = "tool"`, die übergebene Aufrufkennung als `tool_call_id` sowie `content` mit dem Text des Katalogbelegs. Bei der Maus ist die **Produkt-ID 2**, im Replay lautet die **Aufrufkennung b**. Ersetzen Sie in `Agent/ToolMessages.cs` die Methode samt Rumpf. Die fertige Methode sieht so aus.
+1. Verfolgen Sie in [Program.cs](Agent/Program.cs) die Schritte ab `ListToolsAsync`. Welche Komponente liefert das Schema für `get_product`? Wo wird daraus `tools[].function.parameters` für die Modellanfrage?
+2. Implementieren Sie `ForResult(callId, content)`. Die Toolantwort enthält `role = "tool"`, die übergebene Aufrufkennung als `tool_call_id` sowie `content` mit dem Text des Katalogbelegs. Bei der Maus ist die **Produkt-ID 2**, im Replay lautet die **Aufrufkennung b**. Ersetzen Sie in `Agent/ToolMessages.cs` die Methode samt Rumpf. Der Kommentar über der Methode kann stehen bleiben. Die fertige Methode sieht so aus.
 
    ```csharp
        public static JsonObject ForResult(string callId, string content) => new()
@@ -33,9 +31,8 @@ Die Musterlösung sollte zwei Katalogbelege und eine Preisdifferenz von **25,40 
        };
    ```
 
-   Der Kommentar über der Methode kann stehen bleiben.
-
-4. Bauen und starten Sie mit `dotnet run --project Agent -- replay` neu. Tragen Sie dann versuchsweise für beide Ergebnisse dieselbe Aufrufkennung ein. Ändern Sie dazu vorübergehend eine Zeile.
+3. Bauen und starten Sie mit `dotnet run --project Agent -- replay` neu. Das Replay gibt zwei Katalogbelege und eine Preisdifferenz von **25,40 EUR** aus. Die Differenz richtet sich nach den Ländereinstellungen Ihres Rechners: Bei englischen Einstellungen erscheint `Differenz: 25.40 EUR`. Das ist derselbe Betrag und kein Fehler.
+4. Tragen Sie versuchsweise für beide Ergebnisse dieselbe Aufrufkennung ein. Ändern Sie dazu vorübergehend eine Zeile.
 
    ```csharp
            ["tool_call_id"] = "a",

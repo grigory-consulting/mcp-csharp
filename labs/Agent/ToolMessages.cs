@@ -2,10 +2,7 @@ using System.Text.Json.Nodes;
 
 internal static class ToolMessages
 {
-    public static JsonObject ForResult(string callId, string content) => new()
-    {
-        ["role"] = "tool",
-        ["tool_call_id"] = callId,
-        ["content"] = content
-    };
+    // Bilden Sie die Chat-Completions-Nachricht für das Ergebnis eines Tool-Aufrufs.
+    public static JsonObject ForResult(string callId, string content) =>
+        throw new NotImplementedException();
 }
