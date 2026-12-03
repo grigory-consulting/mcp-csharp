@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 405" role="img" aria-labelledby="belegpublikation-title belegpublikation-desc" id="belegpublikation-root"><title id="belegpublikation-title">Der sichtbare Zeitpunkt einer Belegübergabe</title><desc id="belegpublikation-desc">Der Leser kennt den festen Zielnamen. Endet der erste Schreibprozess vor File.Move, fehlt der Beleg, nach erfolgreichem File.Move kann der Leser ihn öffnen.</desc>
+  <defs>
+      <style>#belegpublikation-root { color: #183b66; font-family: system-ui; }</style>
+  </defs><rect x="0" y="0" width="1100" height="405" rx="8" fill="#f4f7fb" stroke="none" stroke-width="2"/><text x="32" y="48" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="27" font-weight="600" fill="#183b66">Was kann ein zweiter Prozess unter dem Zielnamen lesen?</text>
+<line x1="32" y1="73" x2="1068" y2="73" stroke="#b9c6d8" stroke-width="2" stroke-dasharray="none"/>
+<text x="36" y="126" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="27" font-weight="600" fill="#183b66">Abruf</text>
+<text x="36" y="170" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="400" fill="#5a6b82">Produkt prüfen</text>
+<text x="377" y="126" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="27" font-weight="600" fill="#183b66">Temporäre Datei</text>
+<text x="377" y="170" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="400" fill="#5a6b82">Vollständig schreiben</text>
+<text x="756" y="126" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="27" font-weight="600" fill="#183b66">Zieldatei</text>
+<text x="756" y="170" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="400" fill="#5a6b82">Unter dem Zielnamen lesen</text>
+<path d="M233 127 H343 m-8 -6 8 6 -8 6" fill="none" stroke="#2459a6" stroke-width="3" stroke-linecap="round"/>
+<path d="M616 127 H727 m-8 -6 8 6 -8 6" fill="none" stroke="#2459a6" stroke-width="3" stroke-linecap="round"/>
+<line x1="716" y1="187" x2="716" y2="334" stroke="#2459a6" stroke-width="3" stroke-dasharray="8 6"/>
+<text x="725" y="220" text-anchor="start" font-family="'Geist Mono',Menlo,monospace" font-size="21" font-weight="400" fill="#2459a6">File.Move</text>
+<rect x="35" y="250" width="641" height="76" rx="8" fill="#e8f0fb" stroke="none" stroke-width="2"/>
+<text x="58" y="281" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="600" fill="#183b66">Abbruch vor dem Umbenennen</text>
+<text x="58" y="313" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="21" font-weight="400" fill="#183b66">resume meldet einen fehlenden Beleg.</text>
+<rect x="738" y="250" width="329" height="76" rx="8" fill="#ffffff" stroke="#b9c6d8" stroke-width="2"/>
+<text x="755" y="281" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="600" fill="#183b66">Abbruch danach</text>
+<text x="755" y="313" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="21" font-weight="400" fill="#183b66">Der Beleg ist lesbar.</text>
+<text x="36" y="373" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="400" fill="#5a6b82">Annahme: erster erfolgreicher Schreibversuch für diese Produkt-ID im selben Laufordner.</text></svg>

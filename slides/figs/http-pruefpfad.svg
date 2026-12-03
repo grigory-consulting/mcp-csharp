@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 440" role="img" aria-labelledby="http-pruefpfad-title http-pruefpfad-desc" id="http-pruefpfad-root"><title id="http-pruefpfad-title">Vom HTTP-Zugriff bis zur Katalogsuche</title><desc id="http-pruefpfad-desc">Origin und Bearer werden im Beispielserver vor der Fachfunktion geprüft. Ein fehlendes Produkt wird erst nach beiden Zugangskontrollen erkennbar.</desc>
+  <defs>
+      <style>#http-pruefpfad-root { color: #183b66; font-family: system-ui; }</style>
+  </defs><rect x="0" y="0" width="1100" height="440" rx="8" fill="#f4f7fb" stroke="none" stroke-width="2"/><text x="28" y="44" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="27" font-weight="600" fill="#183b66">Gleiche Route, verschiedene letzte erreichte Prüfpunkte</text>
+<text x="28" y="102" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="600" fill="#5a6b82">Aufruf</text>
+<text x="386" y="102" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="600" fill="#5a6b82">Origin</text>
+<text x="566" y="102" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="600" fill="#5a6b82">Bearer</text>
+<text x="744" y="102" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="600" fill="#5a6b82">Katalog</text>
+<text x="895" y="102" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="600" fill="#5a6b82">Ergebnis</text>
+<line x1="24" y1="122" x2="1072" y2="122" stroke="#b9c6d8" stroke-width="2" stroke-dasharray="none"/>
+<text x="28" y="164" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="23" font-weight="400" fill="#183b66">Fremde Origin, Token gültig</text>
+<text x="386" y="164" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="400" fill="#994208">abgelehnt</text>
+<text x="566" y="164" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="400" fill="#5a6b82">–</text>
+<text x="744" y="164" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="400" fill="#5a6b82">–</text>
+<text x="895" y="164" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="600" fill="#2459a6">HTTP 403</text>
+<rect x="20" y="190" width="1060" height="51" rx="0" fill="#e8f0fb" stroke="none" stroke-width="2"/>
+<text x="28" y="222" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="23" font-weight="400" fill="#183b66">Ohne Origin, Token fehlt</text>
+<text x="386" y="222" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="400" fill="#183b66">passiert</text>
+<text x="566" y="222" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="400" fill="#994208">abgelehnt</text>
+<text x="744" y="222" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="400" fill="#5a6b82">–</text>
+<text x="895" y="222" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="600" fill="#2459a6">HTTP 401</text>
+<text x="28" y="280" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="23" font-weight="400" fill="#183b66">Token gültig, Produkt 99¹</text>
+<text x="386" y="280" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="400" fill="#183b66">passiert</text>
+<text x="566" y="280" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="400" fill="#183b66">passiert</text>
+<text x="744" y="280" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="400" fill="#994208">fehlt</text>
+<text x="895" y="280" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="600" fill="#2459a6">isError</text>
+<rect x="20" y="306" width="1060" height="51" rx="0" fill="#e8f0fb" stroke="none" stroke-width="2"/>
+<text x="28" y="338" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="23" font-weight="400" fill="#183b66">Token gültig, Produkt 3¹</text>
+<text x="386" y="338" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="400" fill="#183b66">passiert</text>
+<text x="566" y="338" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="400" fill="#183b66">passiert</text>
+<text x="744" y="338" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="400" fill="#183b66">Treffer</text>
+<text x="895" y="338" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="600" fill="#2459a6">199,00 EUR</text>
+<line x1="24" y1="370" x2="1072" y2="370" stroke="#b9c6d8" stroke-width="2" stroke-dasharray="none"/>
+<text x="27" y="408" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="21" font-weight="400" fill="#5a6b82">¹ Ohne Origin-Header. Ein Strich bedeutet: Diese Prüfung wird gar nicht erreicht.</text></svg>

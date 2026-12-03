@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 421" role="img" aria-labelledby="rollen-im-aufruf-title rollen-im-aufruf-desc" id="rollen-im-aufruf-root"><title id="rollen-im-aufruf-title">Was sieht jede Rolle beim Werkzeugaufruf?</title><desc id="rollen-im-aufruf-desc">Der Host sendet die Frage und den Toolvertrag an die OpenAI API. Auf den Vorschlag des Modells hin ruft der MCP-Client den Katalog mit der Produkt-ID 2 auf. Der Host gibt das Ergebnis mit der Aufrufkennung an das Modell zurück.</desc>
+  <defs>
+      <style>#rollen-im-aufruf-root { color: #183b66; font-family: system-ui; }</style>
+  </defs><rect x="0" y="0" width="1100" height="421" rx="8" fill="#f4f7fb" stroke="none" stroke-width="2"/><text x="100" y="43" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="23" font-weight="600" fill="#183b66">Einkauf</text>
+<line x1="100" y1="65" x2="100" y2="399" stroke="#b9c6d8" stroke-width="2" stroke-dasharray="5 7"/>
+<text x="430" y="43" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="23" font-weight="600" fill="#183b66">C#-Host + Client</text>
+<line x1="430" y1="65" x2="430" y2="399" stroke="#b9c6d8" stroke-width="2" stroke-dasharray="5 7"/>
+<text x="754" y="43" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="23" font-weight="600" fill="#183b66">OpenAI API</text>
+<line x1="754" y1="65" x2="754" y2="399" stroke="#b9c6d8" stroke-width="2" stroke-dasharray="5 7"/>
+<text x="1000" y="43" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="23" font-weight="600" fill="#183b66">MCP-Server</text>
+<line x1="1000" y1="65" x2="1000" y2="399" stroke="#b9c6d8" stroke-width="2" stroke-dasharray="5 7"/>
+<path d="M100 104 H430 m-9 -6 9 6 -9 6" fill="none" stroke="#2459a6" stroke-width="2" stroke-linecap="round"/>
+<text x="265.0" y="95" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="400" fill="#183b66">„Was spare ich?“</text>
+<path d="M430 161 H754 m-9 -6 9 6 -9 6" fill="none" stroke="#2459a6" stroke-width="2" stroke-linecap="round"/>
+<text x="592.0" y="152" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="400" fill="#183b66">Frage und Toolbeschreibung</text>
+<path d="M754 216 H430 m9 -6 -9 6 9 6" fill="none" stroke="#2459a6" stroke-width="2" stroke-linecap="round"/>
+<text x="592.0" y="207" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="400" fill="#183b66">Vorschlag mit Artikel-ID</text>
+<path d="M430 277 H1000 m-9 -6 9 6 -9 6" fill="none" stroke="#2459a6" stroke-width="2" stroke-linecap="round"/>
+<text x="715.0" y="268" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="400" fill="#183b66">tools/call · Produkt-ID 2</text>
+<path d="M1000 335 H430 m9 -6 -9 6 9 6" fill="none" stroke="#2459a6" stroke-width="2" stroke-linecap="round"/>
+<text x="715.0" y="326" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="400" fill="#183b66">Textblock mit Produktdaten</text>
+<path d="M430 393 H754 m-9 -6 9 6 -9 6" fill="none" stroke="#2459a6" stroke-width="2" stroke-linecap="round"/>
+<text x="592.0" y="384" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="400" fill="#183b66">Aufrufkennung und Toolantwort</text></svg>

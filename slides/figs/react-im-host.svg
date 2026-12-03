@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 376" role="img" aria-labelledby="react-im-host-title react-im-host-desc" id="react-im-host-root"><title id="react-im-host-title">ReAct-Schleife im C#-Host</title><desc id="react-im-host-desc">Die OpenAI API liefert tool_calls, der C#-Host prüft sie und ruft get_product mit CallToolAsync auf, die Toolnachricht mit tool_call_id geht in der nächsten Runde zurück, höchstens sechs Modellrunden und acht Toolversuche.</desc>
+<defs><marker id="a" markerWidth="12" markerHeight="10" refX="11" refY="5" orient="auto"><polygon points="0 0, 12 5, 0 10" fill="#5a6b82"/></marker><marker id="a-blue" markerWidth="12" markerHeight="10" refX="11" refY="5" orient="auto"><polygon points="0 0, 12 5, 0 10" fill="#2459a6"/></marker></defs>
+<rect x="0" y="0" width="1100" height="376" rx="8" fill="#f4f7fb"/>
+<path d="M164 104 H198" fill="none" stroke="#5a6b82" stroke-width="2" marker-end="url(#a)"/>
+<path d="M420 104 H582" fill="none" stroke="#5a6b82" stroke-width="2" marker-end="url(#a)"/>
+<rect x="441" y="72" width="122" height="26" rx="2" fill="#f4f7fb"/><text x="502" y="92" text-anchor="middle" font-family="Consolas,Menlo,monospace" font-size="18" font-weight="400" fill="#183b66">tool_calls</text>
+<path d="M824 84 H918" fill="none" stroke="#2459a6" stroke-width="2" marker-end="url(#a-blue)"/>
+<path d="M920 128 H826" fill="none" stroke="#2459a6" stroke-width="2" marker-end="url(#a-blue)"/>
+<text x="872" y="32" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="18" font-weight="700" fill="#2459a6">MCP</text>
+<path d="M704 164 V250" fill="none" stroke="#5a6b82" stroke-width="2" marker-end="url(#a)"/>
+<path d="M584 304 H388 Q380 304 380 296 V166" fill="none" stroke="#5a6b82" stroke-width="2" marker-end="url(#a)"/>
+<rect x="411" y="272" width="142" height="26" rx="2" fill="#f4f7fb"/><text x="482" y="292" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="18" font-weight="400" fill="#183b66">nächste Runde</text>
+<path d="M280 164 V296 Q280 304 272 304 H166" fill="none" stroke="#5a6b82" stroke-width="2" marker-end="url(#a)"/>
+<rect x="178" y="272" width="89" height="26" rx="2" fill="#f4f7fb"/><text x="222" y="292" text-anchor="middle" font-family="Consolas,Menlo,monospace" font-size="18" font-weight="400" fill="#183b66">content</text>
+<rect x="24" y="64" width="140" height="80" rx="6" fill="#f4f7fb"/>
+<rect x="24" y="64" width="140" height="80" rx="6" fill="#eaeff6" stroke="#b9c6d8" stroke-width="2"/>
+<text x="94" y="112" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="600" fill="#183b66">Frage</text>
+<rect x="200" y="44" width="220" height="120" rx="6" fill="#f4f7fb"/>
+<rect x="200" y="44" width="220" height="120" rx="6" fill="#ffffff" stroke="#183b66" stroke-width="2"/>
+<text x="216" y="74" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="18" font-weight="700" fill="#2459a6">REASON</text>
+<text x="310" y="110" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="600" fill="#183b66">OpenAI API</text>
+<text x="310" y="142" text-anchor="middle" font-family="Consolas,Menlo,monospace" font-size="19" font-weight="400" fill="#5a6b82">gpt-6-luna</text>
+<rect x="584" y="44" width="240" height="120" rx="6" fill="#f4f7fb"/>
+<rect x="584" y="44" width="240" height="120" rx="6" fill="#ffffff" stroke="#183b66" stroke-width="2"/>
+<text x="600" y="74" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="18" font-weight="700" fill="#2459a6">ACT</text>
+<text x="704" y="110" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="600" fill="#183b66">C#-Host</text>
+<text x="704" y="142" text-anchor="middle" font-family="Consolas,Menlo,monospace" font-size="19" font-weight="400" fill="#5a6b82">CallToolAsync</text>
+<rect x="920" y="44" width="156" height="120" rx="6" fill="#f4f7fb"/>
+<rect x="920" y="44" width="156" height="120" rx="6" fill="#e3ecf7" stroke="#2459a6" stroke-width="2"/>
+<text x="998" y="100" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="600" fill="#183b66">MCP-Server</text>
+<text x="998" y="130" text-anchor="middle" font-family="Consolas,Menlo,monospace" font-size="19" font-weight="400" fill="#5a6b82">get_product</text>
+<rect x="584" y="252" width="240" height="104" rx="6" fill="#f4f7fb"/>
+<rect x="584" y="252" width="240" height="104" rx="6" fill="#ffffff" stroke="#183b66" stroke-width="2"/>
+<text x="600" y="282" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="18" font-weight="700" fill="#2459a6">OBSERVE</text>
+<text x="704" y="318" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="600" fill="#183b66">Toolnachricht</text>
+<text x="704" y="350" text-anchor="middle" font-family="Consolas,Menlo,monospace" font-size="19" font-weight="400" fill="#5a6b82">tool_call_id</text>
+<rect x="24" y="264" width="140" height="80" rx="6" fill="#f4f7fb"/>
+<rect x="24" y="264" width="140" height="80" rx="6" fill="#eaeff6" stroke="#b9c6d8" stroke-width="2"/>
+<text x="94" y="312" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="600" fill="#183b66">Antwort</text>
+</svg>

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 432" role="img" aria-labelledby="oauth-code-pkce-title oauth-code-pkce-desc">
+  <title id="oauth-code-pkce-title">OAuth-Freigabe für einen MCP-Server</title>
+  <desc id="oauth-code-pkce-desc">Der Nutzer gibt den Zugriff im Browser frei, der Browser bringt den Autorisierungscode zum MCP-Client zurück und der Client tauscht den Code mit seinem Verifier gegen ein Zugriffstoken für den MCP-Server.</desc>
+  <defs>
+    <marker id="oauth-code-pkce-arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L9 5 L0 10 Z" fill="#2459a6"/></marker>
+    <marker id="oauth-code-pkce-return" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L9 5 L0 10 Z" fill="#183b66"/></marker>
+  </defs>
+  <rect width="1120" height="432" rx="8" fill="#f4f7fb"/>
+  <g font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+    <path d="M108 52 V424" fill="none" stroke="#b9c6d8" stroke-width="2" stroke-dasharray="4 6"/>
+    <rect x="4" y="8" width="208" height="40" rx="6" fill="#e8f0fb"/>
+    <text x="108" y="35" font-size="22" font-weight="600" fill="#183b66">Nutzer im Browser</text>
+    <path d="M420 52 V424" fill="none" stroke="#b9c6d8" stroke-width="2" stroke-dasharray="4 6"/>
+    <rect x="332" y="8" width="176" height="40" rx="6" fill="#e8f0fb"/>
+    <text x="420" y="35" font-size="22" font-weight="600" fill="#183b66">MCP-Client</text>
+    <path d="M772 52 V424" fill="none" stroke="#b9c6d8" stroke-width="2" stroke-dasharray="4 6"/>
+    <rect x="656" y="8" width="232" height="40" rx="6" fill="#e8f0fb"/>
+    <text x="772" y="35" font-size="22" font-weight="600" fill="#183b66">Authorization Server</text>
+    <path d="M1016 52 V424" fill="none" stroke="#b9c6d8" stroke-width="2" stroke-dasharray="4 6"/>
+    <rect x="922" y="8" width="188" height="40" rx="6" fill="#e8f0fb"/>
+    <text x="1016" y="35" font-size="22" font-weight="600" fill="#183b66">MCP-Server</text>
+    <path d="M420 96 H108" fill="none" stroke="#2459a6" stroke-width="2.2" marker-end="url(#oauth-code-pkce-arrow)"/>
+    <rect x="118" y="62" width="292" height="28" fill="#f4f7fb"/>
+    <text x="264" y="86" font-size="20" fill="#183b66">Browser mit Challenge öffnen</text>
+    <path d="M108 148 H772" fill="none" stroke="#2459a6" stroke-width="2.2" marker-end="url(#oauth-code-pkce-arrow)"/>
+    <rect x="218" y="114" width="444" height="28" fill="#f4f7fb"/>
+    <text x="440" y="138" font-size="20" fill="#183b66">Challenge senden und Zugriff freigeben</text>
+    <path d="M772 200 H108" fill="none" stroke="#183b66" stroke-width="2.2" stroke-dasharray="6 4" marker-end="url(#oauth-code-pkce-return)"/>
+    <rect x="112" y="166" width="656" height="28" fill="#f4f7fb"/>
+    <text x="440" y="190" font-size="20" fill="#183b66">Mit Autorisierungscode zur registrierten Callback-Adresse umleiten</text>
+    <path d="M108 252 H420" fill="none" stroke="#2459a6" stroke-width="2.2" marker-end="url(#oauth-code-pkce-arrow)"/>
+    <rect x="128" y="218" width="272" height="28" fill="#f4f7fb"/>
+    <text x="264" y="242" font-size="20" fill="#183b66">Callback mit Code aufrufen</text>
+    <path d="M420 304 H772" fill="none" stroke="#2459a6" stroke-width="2.2" marker-end="url(#oauth-code-pkce-arrow)"/>
+    <rect x="370" y="270" width="452" height="28" fill="#f4f7fb"/>
+    <text x="596" y="294" font-size="20" fill="#183b66">Code und Verifier an den Token-Endpunkt</text>
+    <path d="M772 356 H420" fill="none" stroke="#183b66" stroke-width="2.2" stroke-dasharray="6 4" marker-end="url(#oauth-code-pkce-return)"/>
+    <rect x="408" y="322" width="376" height="28" fill="#f4f7fb"/>
+    <text x="596" y="346" font-size="20" fill="#183b66">Zugriffstoken nach PKCE-Prüfung</text>
+    <path d="M420 408 H1016" fill="none" stroke="#2459a6" stroke-width="2.2" marker-end="url(#oauth-code-pkce-arrow)"/>
+    <rect x="490" y="374" width="456" height="28" fill="#f4f7fb"/>
+    <text x="718" y="398" font-size="20" fill="#183b66">MCP-Aufruf mit Zugriffstoken senden</text>
+  </g>
+</svg>

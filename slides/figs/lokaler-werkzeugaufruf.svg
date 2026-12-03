@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 335" role="img" aria-labelledby="lokaler-werkzeugaufruf-title lokaler-werkzeugaufruf-desc" id="lokaler-werkzeugaufruf-root"><title id="lokaler-werkzeugaufruf-title">Der C#-Host vermittelt zwischen Modell und Katalog</title><desc id="lokaler-werkzeugaufruf-desc">Der Host sendet Verlauf und Werkzeugschema über HTTPS an OpenAI. Das Modell liefert einen Werkzeugvorschlag. Der Host ruft auf dem Teilnehmerrechner den lokalen MCP-Server auf. Die Toolantwort gelangt als Teil des nächsten API-Requests zum Modell.</desc>
+<defs>
+      <style>#lokaler-werkzeugaufruf-root { color: #183b66; font-family: system-ui; }</style><marker id="lokaler-werkzeugaufruf-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#2459a6"/></marker></defs>
+<rect width="1100" height="335" rx="8" fill="#f4f7fb"/>
+<g fill="#5a6b82" font-family="Arial, sans-serif" font-size="18"><text x="26" y="43">OpenAI</text><text x="450" y="43">Teilnehmerrechner</text></g>
+<path d="M350 12 V70 M350 241 V282" fill="none" stroke="#b9c6d8" stroke-width="2" stroke-dasharray="5 5"/><g fill="none" stroke="#2459a6" stroke-width="2.5" marker-end="url(#lokaler-werkzeugaufruf-a)"><path d="M447 120 H230"/><path d="M230 222 H447"/><path d="M655 120 H867"/><path d="M867 222 H655"/></g>
+<g stroke="#b9c6d8" stroke-width="2"><rect x="18" y="76" width="210" height="190" rx="6" fill="white"/><rect x="449" y="58" width="204" height="225" rx="6" fill="#e8f0fb" stroke="#2459a6"/><rect x="869" y="76" width="212" height="190" rx="6" fill="white"/></g>
+<g text-anchor="middle" font-family="Arial, sans-serif" fill="#183b66">
+<g font-size="26" font-weight="bold"><text x="123" y="151">OpenAI API</text><text x="551" y="143">C#-Host</text><text x="975" y="151">MCP-Server</text></g>
+<g font-size="19"><text x="123" y="185">gpt-6-luna</text><text x="551" y="180">Agentenschleife</text><text x="551" y="207">und MCP-Client</text><text x="975" y="185">Produktkatalog</text></g>
+<g font-size="17" fill="#2459a6"><text x="338" y="105">Verlauf und Schema</text><text x="338" y="208">Werkzeugvorschlag</text><text x="760" y="105">tools/call</text><text x="760" y="208">Katalogbeleg</text></g>
+<g font-size="17" fill="#5a6b82"><text x="338" y="305">HTTPS · api.openai.com</text><text x="760" y="305">stdio · lokal</text></g></g></svg>

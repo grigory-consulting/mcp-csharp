@@ -1,0 +1,8 @@
+internal static class PriceComparison
+{
+    public static decimal Difference(decimal first, decimal second)
+    {
+        // Implementieren Sie den absoluten Abstand zweier EUR-Preise.
+        throw new NotImplementedException("Preisvergleich ergänzen.");
+    }
+}

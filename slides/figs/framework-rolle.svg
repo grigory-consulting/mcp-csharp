@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 403" role="img" aria-labelledby="framework-rolle-title framework-rolle-desc" id="framework-rolle-root"><title id="framework-rolle-title">Zwei Integrationsrichtungen im Kundenframework</title><desc id="framework-rolle-desc">Ein Serveradapter macht eine vorhandene Fachfunktion zugänglich. In der anderen Integrationsrichtung ruft der bestehende Framework-Host ein bekanntes MCP-Werkzeug auf.</desc>
+  <defs>
+      <style>#framework-rolle-root { color: #183b66; font-family: system-ui; }</style>
+  </defs><rect x="0" y="0" width="1100" height="403" rx="8" fill="#f4f7fb" stroke="none" stroke-width="2"/><text x="36" y="48" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="27" font-weight="600" fill="#183b66">Weg A · Das Kundensystem bietet eine Lesefunktion an</text>
+<line x1="36" y1="68" x2="1064" y2="68" stroke="#b9c6d8" stroke-width="2" stroke-dasharray="none"/>
+<text x="38" y="130" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="25" font-weight="600" fill="#183b66">SDK-Prüfclient</text>
+<text x="38" y="164" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="21" font-weight="400" fill="#5a6b82">bekannte Gegenseite</text>
+<text x="413" y="130" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="25" font-weight="600" fill="#2459a6">MCP-Serveradapter</text>
+<text x="413" y="164" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="21" font-weight="400" fill="#5a6b82">im Kundenprojekt</text>
+<text x="838" y="130" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="25" font-weight="600" fill="#183b66">Fachservice</text>
+<text x="838" y="164" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="21" font-weight="400" fill="#5a6b82">liest das Objekt</text>
+<path d="M264 127 H371 m-8 -6 8 6 -8 6" fill="none" stroke="#2459a6" stroke-width="3" stroke-linecap="round"/>
+<path d="M692 127 H802 m-8 -6 8 6 -8 6" fill="none" stroke="#2459a6" stroke-width="3" stroke-linecap="round"/>
+<text x="36" y="249" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="27" font-weight="600" fill="#183b66">Weg B · Das Kundensystem verwendet ein Werkzeug</text>
+<line x1="36" y1="270" x2="1064" y2="270" stroke="#b9c6d8" stroke-width="2" stroke-dasharray="none"/>
+<text x="38" y="332" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="25" font-weight="600" fill="#183b66">Framework-Host</text>
+<text x="38" y="366" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="21" font-weight="400" fill="#5a6b82">startet den Auftrag</text>
+<text x="413" y="332" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="25" font-weight="600" fill="#2459a6">MCP-Client</text>
+<text x="413" y="366" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="21" font-weight="400" fill="#5a6b82">im Kundenprojekt</text>
+<text x="838" y="332" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="25" font-weight="600" fill="#183b66">Beispielserver</text>
+<text x="838" y="366" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="21" font-weight="400" fill="#5a6b82">liefert den Beleg</text>
+<path d="M264 329 H371 m-8 -6 8 6 -8 6" fill="none" stroke="#2459a6" stroke-width="3" stroke-linecap="round"/>
+<path d="M692 329 H802 m-8 -6 8 6 -8 6" fill="none" stroke="#2459a6" stroke-width="3" stroke-linecap="round"/></svg>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 378" role="img" aria-labelledby="vertrag-und-wert-title vertrag-und-wert-desc" id="vertrag-und-wert-root"><title id="vertrag-und-wert-title">Vom Methodenparameter zum Katalogergebnis</title><desc id="vertrag-und-wert-desc">Eine ganzzahlige ID erfüllt den veröffentlichten Vertrag, kann bei der Suche nach einem Produkt aber einen fachlichen Fehler ergeben.</desc>
+  <defs>
+      <style>#vertrag-und-wert-root { color: #183b66; font-family: system-ui; }</style>
+  </defs><rect x="0" y="0" width="1100" height="378" rx="8" fill="#f4f7fb" stroke="none" stroke-width="2"/><text x="32" y="46" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="400" fill="#183b66">Definition in C#</text>
+<line x1="32" y1="68" x2="332" y2="68" stroke="#b9c6d8" stroke-width="2" stroke-dasharray="none"/>
+<text x="32" y="124" text-anchor="start" font-family="'Geist Mono',Menlo,monospace" font-size="26" font-weight="400" fill="#2459a6">int id</text>
+<text x="32" y="175" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="400" fill="#5a6b82">Die Methode erwartet eine Zahl.</text>
+<text x="400" y="46" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="400" fill="#183b66">Veröffentlichter Vertrag</text>
+<line x1="400" y1="68" x2="700" y2="68" stroke="#b9c6d8" stroke-width="2" stroke-dasharray="none"/>
+<text x="400" y="124" text-anchor="start" font-family="'Geist Mono',Menlo,monospace" font-size="26" font-weight="400" fill="#2459a6">&quot;type&quot;: &quot;integer&quot;</text>
+<text x="400" y="175" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="400" fill="#5a6b82">Das SDK beschreibt den Eingabetyp.</text>
+<text x="768" y="46" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="400" fill="#183b66">Konkreter Aufruf</text>
+<line x1="768" y1="68" x2="1068" y2="68" stroke="#b9c6d8" stroke-width="2" stroke-dasharray="none"/>
+<text x="768" y="124" text-anchor="start" font-family="'Geist Mono',Menlo,monospace" font-size="26" font-weight="400" fill="#2459a6">{&quot;id&quot;: 99}</text>
+<text x="768" y="175" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="400" fill="#5a6b82">99 ist eine ganze Zahl.</text>
+<path d="M340 111 H382 m-8 -6 8 6 -8 6" fill="none" stroke="#2459a6" stroke-width="3" stroke-linecap="round"/>
+<path d="M708 111 H750 m-8 -6 8 6 -8 6" fill="none" stroke="#2459a6" stroke-width="3" stroke-linecap="round"/>
+<path d="M912 194 V234 H550 V254" fill="none" stroke="#2459a6" stroke-width="3" stroke-linecap="round"/>
+<rect x="110" y="254" width="880" height="96" rx="8" fill="#e8f0fb" stroke="none" stroke-width="2"/>
+<text x="140" y="294" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="26" font-weight="600" fill="#183b66">Erst die Fachmethode sucht ID 99 im Katalog.</text>
+<text x="140" y="330" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="400" fill="#183b66">isError = true. Für ID 99 liegt kein Preis vor.</text></svg>
