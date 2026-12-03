@@ -175,7 +175,7 @@ Im Projekt `Agent` liest der Host das tatsächliche MCP-Schema. Er sendet es zus
  "content":"{\"id\":2,\"name\":\"Maus\",\"priceEur\":24.50,\"currency\":\"EUR\"}"}
 ```
 
-Implementieren Sie die Zuordnung in der Startfassung von `ToolMessages.cs`. Die Anleitung steht in `labs/AGENT-LABS.md`. Vergleichen Sie die Lösung mit `Agent/ToolMessages.cs`. Führen Sie den modellfreien Replay-Lauf und danach mit Ihrem OpenAI-Schlüssel einen API-Lauf aus. Das Modell `gpt-6-luna` nutzt für Chat Completions mit Werkzeugen `reasoning_effort=none`. Falls der Trainer eine andere zugelassene Modell-ID nennt, setzen Sie diese im Aufruf ein.
+Leeren Sie in `Agent/ToolMessages.cs` die Methode `ForResult` und schreiben Sie die Zuordnung neu. Die Anleitung steht in `labs/AGENT-LABS.md`. Führen Sie den modellfreien Replay-Lauf und danach mit Ihrem OpenAI-Schlüssel einen API-Lauf aus. Das Modell `gpt-6-luna` nutzt für Chat Completions mit Werkzeugen `reasoning_effort=none`. Falls der Trainer eine andere zugelassene Modell-ID nennt, setzen Sie diese im Aufruf ein.
 
 ```sh
 dotnet run --project Agent -- replay

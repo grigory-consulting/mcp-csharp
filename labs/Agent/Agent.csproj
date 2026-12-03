@@ -9,6 +9,5 @@
     <FrameworkReference Include="Microsoft.AspNetCore.App" />
     <PackageReference Include="ModelContextProtocol.Core" Version="2.2.0" />
     <ProjectReference Include="../Server/Server.csproj" ReferenceOutputAssembly="false" />
-    <Compile Remove="Start/**/*.cs" />
   </ItemGroup>
 </Project>
