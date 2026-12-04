@@ -9,3 +9,5 @@ Die [Agenda](agenda.md) zeigt den Ablauf beider Tage. Im [Teilnehmerheft](Teilne
 **Folien.** Die [PDF-Fassung](Schulungsfolien.pdf) lässt sich direkt lesen. Für Obsidian mit Slides Extended kopieren Sie den vollständigen Ordner `slides` in Ihren Vault. Öffnen Sie die [Foliennotiz](slides/mcp-csharp.md) und wählen Sie in der Befehlspalette **Slides Extended: Show slide preview**.
 
 **Arbeitsblätter.** Ihre Messwerte und Notizen können Sie direkt im [Teilnehmerheft in Markdown](Teilnehmerheft.md) ergänzen.
+
+**RAG-Komplettkurs.** Die Folien zum RAG-Seminar liegen als PDF auf [Deutsch](rag-folien/RAG-Komplettkurs-Folien-de.pdf) und auf [Englisch](rag-folien/RAG-Komplettkurs-Folien-en.pdf) bei.
